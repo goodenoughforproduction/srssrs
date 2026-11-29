@@ -1,6 +1,6 @@
-pub mod rss_entity;
+pub mod entities;
 
-pub use rss_entity::RssEntity;
+pub use entities::rss_entity::RssEntity;
 
 pub fn add(left: u64, right: u64) -> u64 {
     left + right
