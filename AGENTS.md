@@ -1,1 +1,1 @@
-entities are created at crates/domain/entities/<entity name>.rs
+entities are created at crates/domain/src/entities/<entity name>.rs
