@@ -1,3 +1,4 @@
+#[path = "../entities/rss_entity.rs"]
 pub mod rss_entity;
 
 pub use rss_entity::RssEntity;
