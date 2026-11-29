@@ -1,0 +1,6 @@
+[package]
+name = "interface_adapters"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
