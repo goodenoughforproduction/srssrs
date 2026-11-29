@@ -1,4 +1,6 @@
 pub mod entities;
+pub mod traits;
+pub mod value_objects;
 
 pub use entities::rss_entity::RssEntity;
 
